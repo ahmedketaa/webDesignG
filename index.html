@@ -1,0 +1,70 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>CRUD Project</title>
+</head>
+<body>
+    
+    <div class="container">
+        
+        <div class="w-75  p-5 m-auto mt-3 rounded-3">
+               
+            <h3 class="text-center">ADD PRODUCT</h3>
+             <input class="form-control my-2" id="searchInput" placeholder="search by name,.." type="text">
+            <label for="productID">Product ID:</label>
+            <input class="form-control" type="number" id="productID">
+
+            <label for="productName">Product Name:</label>
+            <input class="form-control "  type="text" id="productName">
+            <div id="nameAlert" class="d-none alert alert-danger mt-2">
+                The name should be min 3 char and max 8
+            </div>
+            <label for="productPrice">Product Price:</label>
+            <input class="form-control" type="number" id="productPrice">
+
+            <label for="productCategory">Select Category</label>
+            <select class="form-control" name="" id="productCategory">
+                <option value="mobile">Mobile</option>
+                <option value="laptop">Laptop</option>
+                <option value="smart watch">Smart Watch</option>
+                <option value="tv">TV</option>
+
+            </select>
+
+            <label for="productQunt">Product Quantity:</label>
+            <input class="form-control" type="number" id="productQunt">
+
+            <label for="productDesc">Product Description</label>
+            <textarea class="form-control" name="" id="productDesc"></textarea>
+               <div class="g text-end">
+                 <button  id="addBtn" class="btn btn-primary mt-2 ">add product</button>
+               </div>
+        </div>
+        <div class="table ">
+            <table class="table table-primary text-success table-striped mt-3 table-bordered table-hover text-center">
+                <thead>
+                    <th>ID</th>
+                    <th> Name</th>
+                    <th>Price</th>
+                    <th>Category</th>
+                    <th>Quantity</th>
+                    <th>Description</th>
+                    <th></th>
+                    <th></th>
+                </thead>
+                <tbody id="productRow">
+                    
+                </tbody>
+        </table>
+        </div>
+    </div>
+
+<script src="./js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
